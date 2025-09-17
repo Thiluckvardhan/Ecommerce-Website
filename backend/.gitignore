@@ -1,0 +1,13 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+.Oenv  # if that is your secret env file
+
+# Logs
+*.log
+
+# OS/IDE files
+.DS_Store
+.vscode/
